@@ -5,6 +5,8 @@
 
 using namespace std;
 
+//문법이 생김, C++, class 
+
 //Heart
 //0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
 //Spade
@@ -16,6 +18,8 @@ using namespace std;
 
 //똑같은 카드가 나옴 안됨.
 
+
+//stack X
 int Player[CARDSIZE];
 int Cards[CARDSIZE] = { 0, };
 string CardType[4] = { "Heart", "Spade", "Diamond", "Clover" };
@@ -28,6 +32,7 @@ int PlayerScore[3] = { 0, };
 
 int TotalComputerScore;
 int TotalPlayerScore;
+
 
 
 string DrawShape(int CardNumber)
@@ -153,18 +158,15 @@ void Draw()
 }
 
 
-
-
-
-
 int main() //entry point
 {
+
 	//절차 지향 프로그래밍
-	Init();
-	Shuffle();
-	Deal();
-	PreProcess();
-	Draw();
+	//Init();
+	//Shuffle();
+	//Deal();
+	//PreProcess();
+	//Draw();
 
 	return 0;
 }
